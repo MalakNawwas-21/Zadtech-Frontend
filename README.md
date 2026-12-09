@@ -5,8 +5,9 @@
 تجمع بين المتعلمين والمدربين وصنّاع المحتوى.
 
 ## 📋 نبذة عن المشروع
-مشروع تخرج تم تطويره ضمن فريق عمل،
-ويحتوي هذا المستودع على **الواجهة الأمامية (Frontend)** الخاصة بالمنصة.
+مشروع تخرج متكامل تم إنجازه بالتعاون مع فريق عمل،
+ويحتوي هذا المستودع على **الواجهة الأمامية (Frontend)** الخاصة بالمنصة،
+والتي قمتُ بتطويرها وبنائها بشكل منفرد بالكامل.
 تهدف المنصة إلى توفير محتوى برمجي عربي منظم ومتاح بسهولة،
 ودعم المعلّمين ومنشئي المحتوى لنشر موادهم التعليمية
 والوصول إلى شريحة أوسع من المتعلمين.
@@ -21,13 +22,13 @@
   بين الأقسام بسهولة ووضوح.
 
 ## 🧩 نطاق هذا المستودع (Frontend)
-- يركّز هذا المستودع على بناء وتنسيق واجهات المستخدم
-  والتفاعل الأمامي للمنصة.
-- تم إنجاز المشروع كمشروع تخرج بالتعاون مع فريق العمل.
+- يضم هذا المستودع كود **الواجهة الأمامية (Frontend)** الذي قمتُ بتطويره وتنسيقه منفردةً
+  لبناء واجهات المستخدم والتفاعل الأمامي للمنصة.
+- تم تطوير المنصة الكاملة (بشقيها الأمامي والخلفي) كمشروع تخرج ضمن فريق عمل.
 
 ## 🛠️ التقنيات المستخدمة
 HTML5, CSS3, JavaScript, Git & GitHub Pages.
- 
+
 </div>
 
 ---
@@ -38,7 +39,7 @@ HTML5, CSS3, JavaScript, Git & GitHub Pages.
 **ZADtech** is an Arabic programming education and content-sharing platform
 offering courses, articles, books, and podcasts while serving learners,
 educators, and content creators. This repository contains the **Frontend**
-implementation developed as part of a team graduation project
-using **HTML5, CSS3, and JavaScript**.
+implementation—which I developed **independently**—as part of a team
+graduation project, built using **HTML5, CSS3, and JavaScript**.
 
 </div>
