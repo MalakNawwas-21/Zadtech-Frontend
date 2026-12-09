@@ -27,11 +27,7 @@
 
 ## 🛠️ التقنيات المستخدمة
 HTML5, CSS3, JavaScript, Git & GitHub Pages.
-
-## 🚀 الروابط
-- **الرابط المباشر (Live Demo):** `أضف رابط GitHub Pages هنا`
-- **مستودع الواجهة الأمامية:** `https://github.com/MalakNawwas-21/zadtech-frontend`
-
+ 
 </div>
 
 ---
